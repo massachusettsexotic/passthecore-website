@@ -1,6 +1,6 @@
 /* Keeps a copy of the app on the device so it opens without internet after the first visit.
    Live weather, place search, the map and product labels still need a connection. */
-const CACHE = "ipm-233cd640c5";
+const CACHE = "ipm-1d9e0ae62a";
 const FILES = ["./","index.html","data.enc","style.css","manifest.json","icon-192.png","icon-512.png","loader.js"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => {
